@@ -1,0 +1,20 @@
+package com.exception.handling;
+
+public class Example5 {
+
+	public static void main(String[] args) {
+		// Multiple try catch
+
+		try {
+			int a = 10 / 10;
+			int a1[] = new int[2];
+			System.out.println(a1[4]);
+			Person p = null;
+			System.out.println(p.getName());
+		} 	
+		finally {
+			System.out.println("Hello in finally block");
+		}
+	}
+
+}
